@@ -1,0 +1,22 @@
+{
+  "mei": {
+    "version": "1.0.16",
+    "archivo": "mei-1.0.16.bin",
+    "huella": "c330bc2ab345e6fdd8ff5c76f120e904d697174d00fa832a95e54436be7140b0"
+  },
+  "jetpack": {
+    "version": "1.0.15",
+    "archivo": "jetpack-1.0.15.bin",
+    "huella": "51c9069ed7cceef85429fd3a6fcb93738f520b97edb8249450e098d8ec2ec4ea"
+  },
+  "jarvis": {
+    "version": "1.0.15",
+    "archivo": "jarvis-1.0.15.bin",
+    "huella": "8370a1176791208d817b943a1007c7c371049c47d25499b7991b5f5e07cfa87e"
+  },
+  "canal": {
+    "version": "1.0.15",
+    "archivo": "canal-1.0.15.bin",
+    "huella": "cb2031438293da3d4a952d136b61d6d2f81755e0cdba6358a34f8189221e5619"
+  }
+}
